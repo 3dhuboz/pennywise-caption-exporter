@@ -1,0 +1,4 @@
+exporter/artifacts/
+exporter/bin/
+exporter/vendor/
+exporter/fixtures/generated/

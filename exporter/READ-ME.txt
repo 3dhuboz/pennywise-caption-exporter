@@ -1,0 +1,37 @@
+PENNYWISE | PHOTO CAPTIONS
+Windows 10/11 (64-bit)
+
+1. Right-click the downloaded ZIP and choose Extract All.
+2. Open the extracted folder. Double-click Pennywise-Caption-Exporter.exe.
+3. Enter your Apple Account email and tick the permission box. Click Sign in.
+   A separate window asks for your password and verification code. Your password
+   may show no characters while typing. Approve Apple's phone notification if asked.
+4. Tick only the property albums. Click Export selected captions.
+5. Check the preview, then click Open folder. Attach Captions-for-Steve.zip to
+   an email to steve@pennywiseit.com.au. No individual screenshots are needed.
+
+Nothing is emailed automatically. Do not email your password, verification codes
+or the sign-in folder. The program never asks you to disable account protection.
+If sign-in fails, an album is missing, the preview has no familiar captions, or
+Windows blocks the app, stop and tell Steve what the message says. Do not disable
+antivirus or Windows security settings.
+
+This utility uses the independent open-source icloudpd project (v1.35.0), not an
+Apple product. Sign-in goes from your computer to Apple using that tool. It reads
+metadata for the albums you select. It does not download the photographs, change
+them, or delete them. Album names and each photo's title, caption, capture metadata
+and reference are included in the return ZIP. GPS fields are omitted. Caption text
+is preserved, including any personal information you wrote into it.
+
+Sign-in session files and original metadata are kept locally under
+%LOCALAPPDATA%\PennywiseCaptionExport. The return ZIP is in Documents\Pennywise
+Caption Exports. Keep the original metadata until Steve confirms receipt; it is
+not included in the email ZIP. You may delete the local sign-in folder after use.
+
+The supplied program is unsigned and needs no administrator access. It has been
+checked on Windows; your own Apple sign-in and caption coverage still need to be
+confirmed by running it. Blank text is counted explicitly. The export covers only
+selected albums in the primary iCloud photo library, not Shared Albums comments.
+
+Upstream source: https://github.com/icloud-photos-downloader/icloud_photos_downloader
+License: see ICLOUDPD-LICENSE.md. Pennywise wrapper source is available from Steve.
