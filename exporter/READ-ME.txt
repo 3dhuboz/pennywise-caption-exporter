@@ -28,9 +28,9 @@ Sign-in session files and original metadata are kept locally under
 Caption Exports. Keep the original metadata until Steve confirms receipt; it is
 not included in the email ZIP. You may delete the local sign-in folder after use.
 
-The supplied program is unsigned and needs no administrator access. It has been
-checked on Windows; your own Apple sign-in and caption coverage still need to be
-confirmed by running it. Blank text is counted explicitly. The export covers only
+The supplied program is unsigned and needs no administrator access. Windows 10/11
+(64-bit) is the intended platform. Your own Apple sign-in and caption coverage
+must be confirmed when running it. Blank text is counted explicitly. The export covers only
 selected albums in the primary iCloud photo library, not Shared Albums comments.
 
 Upstream source: https://github.com/icloud-photos-downloader/icloud_photos_downloader
